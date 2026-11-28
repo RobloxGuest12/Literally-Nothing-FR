@@ -1,0 +1,10 @@
+Package: com.robloxguest12.literallynothingfr
+Name: Literally Nothing FR
+Version: 1.0.0
+Architecture: all
+Maintainer: RobloxGuest12
+Section: Tweaks
+Priority: optional
+Description: A jailbreak tweak that literally does absolutely nothing.
+ This package intentionally contains no binaries, scripts, hooks, preferences,
+ daemons, or installed payload files.
