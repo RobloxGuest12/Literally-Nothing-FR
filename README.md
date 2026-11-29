@@ -4,7 +4,7 @@ An iOS tweak that does Literally nothing
 ### Installation
 Add my repo:
 ```
-https://robloxguest12.github.io/repo
+https://rg12.xcv.cx/repo
 ```
 or Download the deb file from the Releases page
 
